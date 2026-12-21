@@ -1,0 +1,15 @@
+[package]
+name = "reproductor-mint"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+gtk4 = { version = "0.9", features = ["v4_10"] }
+libadwaita = { version = "0.7", features = ["v1_4"] }
+gstreamer = "0.23"
+rustypipe = "0.11"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "process"] }
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls"] }
+walkdir = "2.5"
+lofty = "0.21"
+dirs = "5.0"
